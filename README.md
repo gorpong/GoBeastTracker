@@ -143,7 +143,7 @@ beasttracker/
 │       ├── input.go
 │       └── screen.go
 ├── PHASES.md              # Development roadmap
-├── Claude.md              # AI assistant guidelines
+├── AGENTS.md              # AI assistant guidelines
 └── README.md              # This file
 ```
 
@@ -217,7 +217,7 @@ This project follows strict TDD:
 This is a learning project following a structured development plan. If you'd like to contribute:
 
 1. Review [PHASES.md](PHASES.md) for current phase
-2. Review [Claude.md](Claude.md) for development guidelines
+2. Review [AGENTS.md](AGENTS.md) for development guidelines
 3. Follow TDD principles
 4. Keep changes focused and well-tested
 
